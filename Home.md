@@ -1,6 +1,6 @@
 # PHYSICIS CALCULATOR 
 
-## Resumen:
+## Aplicativo para el cálculo de procesos físicos
 
 ### Autores:
 
