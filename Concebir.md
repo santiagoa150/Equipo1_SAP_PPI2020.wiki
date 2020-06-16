@@ -25,7 +25,7 @@ Con todo el tema del coronavirus y la cuarentena obligatoria hay un gran défici
 
 ![](https://1.bp.blogspot.com/-I56fKLcx_50/XulQ8qCA5mI/AAAAAAAAbFA/UvALY97pboICIEPzwV1s8KnQD6c72XxXwCK4BGAsYHg/d/Diapositiva5.PNG)
 
-## Visión del Producto:
+# Visión del Producto:
 
 ![](https://1.bp.blogspot.com/-hf8Uay3Qcm8/XulQ9URNMkI/AAAAAAAAbFM/3R5TKaJjMCMBoH6xZ4O4XxTHEA-KH2jfwCK4BGAsYHg/s1280/Diapositiva8.PNG)
 
