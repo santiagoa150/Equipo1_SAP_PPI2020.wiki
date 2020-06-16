@@ -1,19 +1,19 @@
 ## Declaración del problema e identificación de la solución:
 
 
-### Learn With Us
+# Learn With Us
 
 ***
 
-### Diagrama de Espina de Pescado
+# Diagrama de Espina de Pescado
 
 ![](https://1.bp.blogspot.com/-12odqFScXAY/XujyB0A5kPI/AAAAAAAAbCw/osidqf4kjh8pBiv2-hGgPuhWqmEBOUUKgCK4BGAsYHg/s1280/image.png)
 
-### Declaración de la situación del problema:
+# Declaración de la situación del problema:
 
 Con todo el tema del coronavirus y la cuarentena obligatoria hay un gran déficit en la parte académica del estudiante dando a esto una falta de interés, la aplicación proporciona enseñanzas y evalúa  al estudiante dándole un seguimiento para mejorar sus capacidades,también es bueno recalcar que algunas personas que están o ya salieron del colegios se sienten con vacíos en algunos temas; solucionando esto El aplicativo abarca varias asignatura dándole al usuario un aprendizaje más completo
 
-### Identificación de los interesados
+# Identificación de los interesados
 
 ![](https://1.bp.blogspot.com/-L57YGbOT7-w/XulTcwyT78I/AAAAAAAAbGU/3F9z1KOSIr0PXJZ0_Ta9NMbXN_SHDs4jACK4BGAsYHg/s1280/IR%2B-%2BTaller%2B2%2B-%2Bcopia.png)
 
@@ -29,11 +29,11 @@ Con todo el tema del coronavirus y la cuarentena obligatoria hay un gran défici
 
 ![](https://1.bp.blogspot.com/-hf8Uay3Qcm8/XulQ9URNMkI/AAAAAAAAbFM/3R5TKaJjMCMBoH6xZ4O4XxTHEA-KH2jfwCK4BGAsYHg/s1280/Diapositiva8.PNG)
 
-### Validación con al menos 5 usuarios.
+# Validación con al menos 5 usuarios.
 ![](https://1.bp.blogspot.com/-guynw-POvSs/XulQ9Lz5ziI/AAAAAAAAbFI/-80lM7i7oOED_u4m8Oh9Xi1P8eucrzywQCK4BGAsYHg/s1280/Diapositiva7.PNG)
 ![](https://1.bp.blogspot.com/-jNPzX0kQOyI/XulQ86i8ZHI/AAAAAAAAbFE/Sh-4AbGHon0IDAklIBDhWjaNbCLgOh-WACK4BGAsYHg/s1280/Diapositiva6.PNG)
 
-### Pitch de Identificación del problema a resolver (22/Jun-26/Jun):
+# Pitch de Identificación del problema a resolver (22/Jun-26/Jun):
 
 Informe: Declaración del problema e identificación de la solución - Tablero Scrum
 
