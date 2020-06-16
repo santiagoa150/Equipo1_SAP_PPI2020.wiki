@@ -19,8 +19,8 @@
 
 ![](https://1.bp.blogspot.com/-t33_f6rD0ag/XujUy6XLcrI/AAAAAAAAbBY/eFs4_2nmEHMCW7yzWkI9glBgDCqxm1XTQCK4BGAsYHg/s743/2020-06-16%2B%25284%2529.png)
 
-## Visión del Producto
-
+## Visión del Producto:
+La proyección a corto plazo está enfocada en terminar las funcionalidades principales del proyecto, así empezar a probarse con estudiantes voluntarios de distintos grados, Para luego pasarlo al conocimiento de diversos maestros y así promover su difusión. En un plazo un poco mayor está planeado el añadimiento o mejoramiento de diversas funcionalidades, según las sugerencias de los alumnos, maestros y otros que prueben el sistema, logrando así en un futuro estar posicionados como una de las principales plataformas para el aprendizaje virtual de mayor relevancia.
 ## Validación con al menos 5 usuarios.
 
 ## Pitch de Identificación del problema a resolver (22/Jun-26/Jun):
