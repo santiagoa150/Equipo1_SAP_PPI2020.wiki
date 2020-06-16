@@ -16,6 +16,8 @@ Identificación de los interesados
 
 ![](https://1.bp.blogspot.com/-sTbIA20IgwI/XujUy7wbF5I/AAAAAAAAbBc/1uF9qEAJj1ow331tz50GCzo4hQwHi2KrQCK4BGAsYHg/s745/2020-06-16%2B%25283%2529.png)
 
+![](https://1.bp.blogspot.com/-t33_f6rD0ag/XujUy6XLcrI/AAAAAAAAbBY/eFs4_2nmEHMCW7yzWkI9glBgDCqxm1XTQCK4BGAsYHg/s743/2020-06-16%2B%25284%2529.png)
+
 Visión del Producto
 
 Validación con al menos 5 usuarios.
