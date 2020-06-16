@@ -7,7 +7,9 @@
 
 ![](https://1.bp.blogspot.com/-12odqFScXAY/XujyB0A5kPI/AAAAAAAAbCw/osidqf4kjh8pBiv2-hGgPuhWqmEBOUUKgCK4BGAsYHg/s1280/image.png)
 
-## Declaración de la situación del problema
+## Declaración de la situación del problema:
+
+Con todo el tema del coronavirus y la cuarentena obligatoria hay un gran déficit en la parte académica del estudiante dando a esto una falta de interés, la aplicación proporciona enseñanzas y evalúa  al estudiante dándole un seguimiento para mejorar sus capacidades,también es bueno recalcar que algunas personas que están o ya salieron del colegios se sienten con vacíos en algunos temas; solucionando esto El aplicativo abarca varias asignatura dándole al usuario un aprendizaje más completo
 
 ## Identificación de los interesados
 
