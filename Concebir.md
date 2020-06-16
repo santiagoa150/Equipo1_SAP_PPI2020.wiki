@@ -29,12 +29,12 @@ La proyección a corto plazo está enfocada en terminar las funcionalidades prin
 con estudiantes voluntarios de distintos grados, Para luego pasarlo al conocimiento de diversos maestros y así promover su difusión. En un plazo un poco mayor está planeado el añadimiento o mejoramiento de diversas funcionalidades, según las sugerencias de los alumnos, maestros y otros que prueben el sistema, logrando así en un futuro estar posicionados como una de las principales plataformas para el aprendizaje virtual de mayor relevancia.
 
 ## Validación con al menos 5 usuarios.
-<html><style>#d{border-style: solid;border-color: black;border:2% ;display: inline-block;width: 100%; text-align: center;font-size: xx-large;}</style><body>
+`<html><style>#d{border-style: solid;border-color: black;border:2% ;display: inline-block;width: 100%; text-align: center;font-size: xx-large;}</style><body>
 <div id="d">VISION</div>
     <div style="border-style: solid;border-color: black;border:2% ;border-top: 0px;display: inline-block;width: 100%; text-align: justify;font-size:medium;">
         <p style="margin-left: 1%;margin-right: 1%;">Es un programa para alumnos y maestros que tienen que profundizar su aprendizaje o buscar diversas estrategias respectivamente, se llama “Learn with us”, es un aplicativo web que permitirá un aprendizaje a profundidad y de forma interactiva, a
             diferencia de las clases convencionales nuestro producto no genera presión en el alumno y recurre a diferentes dinámicas.</p>
-    </div></body></html>
+    </div></body></html>`
 
 ## Pitch de Identificación del problema a resolver (22/Jun-26/Jun):
 
