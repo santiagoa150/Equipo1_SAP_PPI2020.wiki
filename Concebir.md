@@ -1,4 +1,4 @@
-## Declaración del problema e identificación de la solución:
+# Declaración del problema e identificación de la solución:
 
 
 # Learn With Us
