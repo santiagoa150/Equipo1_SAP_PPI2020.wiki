@@ -13,7 +13,7 @@ Con todo el tema del coronavirus y la cuarentena obligatoria hay un gran défici
 
 ## Identificación de los interesados
 
-![](https://1.bp.blogspot.com/-ZcnsV2P4I3Y/XulQ7o_YHqI/AAAAAAAAbEw/ggRgP7ogxT4GY17MwPHI-6ZKMZXfzJQJwCK4BGAsYHg/s1280/Diapositiva1.PNG)
+![](https://1.bp.blogspot.com/-L57YGbOT7-w/XulTcwyT78I/AAAAAAAAbGU/3F9z1KOSIr0PXJZ0_Ta9NMbXN_SHDs4jACK4BGAsYHg/s1280/IR%2B-%2BTaller%2B2%2B-%2Bcopia.png)
 
 ![](https://1.bp.blogspot.com/-cYNdwomoagg/XulQ72LtRbI/AAAAAAAAbE0/t5ycaaw2K5c-pfwMAE7l-L5GwbcTwWE_wCK4BGAsYHg/s1280/Diapositiva2.PNG)
 
