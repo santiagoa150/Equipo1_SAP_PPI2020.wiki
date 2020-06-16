@@ -1,13 +1,13 @@
-#Declaración del problema e identificación de la solución:
+# Declaración del problema e identificación de la solución:
 
-#Título del proyecto
+# Título del proyecto
 ### Learn With Us
 
-#Diagrama de Espina de Pescado
+# Diagrama de Espina de Pescado
 
-#Declaración de la situación del problema
+# Declaración de la situación del problema
 
-#Identificación de los interesados
+# Identificación de los interesados
 
 ![](https://1.bp.blogspot.com/-w_Ycr7kU-KE/XujUygNNOcI/AAAAAAAAbBU/mDIZZMYUbDoHJ1sVAVN_sbA9b6OzVBVfgCK4BGAsYHg/s485/2020-06-16.png)
 
@@ -19,11 +19,11 @@
 
 ![](https://1.bp.blogspot.com/-t33_f6rD0ag/XujUy6XLcrI/AAAAAAAAbBY/eFs4_2nmEHMCW7yzWkI9glBgDCqxm1XTQCK4BGAsYHg/s743/2020-06-16%2B%25284%2529.png)
 
-#Visión del Producto
+# Visión del Producto
 
-#Validación con al menos 5 usuarios.
+# Validación con al menos 5 usuarios.
 
-#Pitch de Identificación del problema a resolver (22/Jun-26/Jun):
+# Pitch de Identificación del problema a resolver (22/Jun-26/Jun):
 
 Informe: Declaración del problema e identificación de la solución - Tablero Scrum
 
