@@ -1,7 +1,7 @@
 ## Declaración del problema e identificación de la solución:
 
-## Título del proyecto
-### Learn With Us
+
+## Learn With Us
 
 ## Diagrama de Espina de Pescado
 
