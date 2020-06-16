@@ -12,6 +12,10 @@ Identificación de los interesados
 
 ![](https://1.bp.blogspot.com/-8oy_k7hby04/XujUySsVaAI/AAAAAAAAbBQ/fSw96oVNuD8Z0zMFvenDOOO7C0KVg2rogCK4BGAsYHg/s748/2020-06-16%2B%25282%2529.png)
 
+![](https://1.bp.blogspot.com/-pAc9jDrxHwo/XujUzI11YfI/AAAAAAAAbBg/8gtEh-LvY107yg6f7kORVfnX-_QjwvuvgCK4BGAsYHg/s751/2020-06-16%2B%25281%2529.png)
+
+![](https://1.bp.blogspot.com/-pAc9jDrxHwo/XujUzI11YfI/AAAAAAAAbBg/8gtEh-LvY107yg6f7kORVfnX-_QjwvuvgCK4BGAsYHg/s751/2020-06-16%2B%25281%2529.png)
+
 Visión del Producto
 
 Validación con al menos 5 usuarios.
