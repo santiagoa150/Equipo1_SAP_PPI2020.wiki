@@ -1,6 +1,6 @@
-# PHYSICIS CALCULATOR 
+# Learn with us
 
-## Aplicativo para el cálculo de procesos físicos
+## Aplicativo para la enseñanza general
 
 ### Autores:
 
