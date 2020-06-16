@@ -13,23 +13,23 @@ Con todo el tema del coronavirus y la cuarentena obligatoria hay un gran défici
 
 ## Identificación de los interesados
 
-![](https://1.bp.blogspot.com/-w_Ycr7kU-KE/XujUygNNOcI/AAAAAAAAbBU/mDIZZMYUbDoHJ1sVAVN_sbA9b6OzVBVfgCK4BGAsYHg/s485/2020-06-16.png)
+![](https://1.bp.blogspot.com/-ZcnsV2P4I3Y/XulQ7o_YHqI/AAAAAAAAbEw/ggRgP7ogxT4GY17MwPHI-6ZKMZXfzJQJwCK4BGAsYHg/s1280/Diapositiva1.PNG)
 
-![](https://1.bp.blogspot.com/-8oy_k7hby04/XujUySsVaAI/AAAAAAAAbBQ/fSw96oVNuD8Z0zMFvenDOOO7C0KVg2rogCK4BGAsYHg/s748/2020-06-16%2B%25282%2529.png)
+![](https://1.bp.blogspot.com/-cYNdwomoagg/XulQ72LtRbI/AAAAAAAAbE0/t5ycaaw2K5c-pfwMAE7l-L5GwbcTwWE_wCK4BGAsYHg/s1280/Diapositiva2.PNG)
 
-![](https://1.bp.blogspot.com/-pAc9jDrxHwo/XujUzI11YfI/AAAAAAAAbBg/8gtEh-LvY107yg6f7kORVfnX-_QjwvuvgCK4BGAsYHg/s751/2020-06-16%2B%25281%2529.png)
+![](https://1.bp.blogspot.com/-HyK6bqA8rW4/XulQ8NPsorI/AAAAAAAAbE4/Aiuva6IEFkorFuP9SUtZwDZCpJmc9jP7ACK4BGAsYHg/s1280/Diapositiva3.PNG)
 
-![](https://1.bp.blogspot.com/-sTbIA20IgwI/XujUy7wbF5I/AAAAAAAAbBc/1uF9qEAJj1ow331tz50GCzo4hQwHi2KrQCK4BGAsYHg/s745/2020-06-16%2B%25283%2529.png)
+![](https://1.bp.blogspot.com/-vLjz1t3FXnE/XulQ8dvXjEI/AAAAAAAAbE8/DoH0Klco5Fgx7vHneR4N3iOBqiNynM6DACK4BGAsYHg/s1280/Diapositiva4.PNG)
 
-![](https://1.bp.blogspot.com/-t33_f6rD0ag/XujUy6XLcrI/AAAAAAAAbBY/eFs4_2nmEHMCW7yzWkI9glBgDCqxm1XTQCK4BGAsYHg/s743/2020-06-16%2B%25284%2529.png)
+![](https://1.bp.blogspot.com/-I56fKLcx_50/XulQ8qCA5mI/AAAAAAAAbFA/UvALY97pboICIEPzwV1s8KnQD6c72XxXwCK4BGAsYHg/d/Diapositiva5.PNG)
 
 ## Visión del Producto:
 
-La proyección a corto plazo está enfocada en terminar las funcionalidades principales del proyecto, así empezar a probarse 
-con estudiantes voluntarios de distintos grados, Para luego pasarlo al conocimiento de diversos maestros y así promover su difusión. En un plazo un poco mayor está planeado el añadimiento o mejoramiento de diversas funcionalidades, según las sugerencias de los alumnos, maestros y otros que prueben el sistema, logrando así en un futuro estar posicionados como una de las principales plataformas para el aprendizaje virtual de mayor relevancia.
+![](https://1.bp.blogspot.com/-hf8Uay3Qcm8/XulQ9URNMkI/AAAAAAAAbFM/3R5TKaJjMCMBoH6xZ4O4XxTHEA-KH2jfwCK4BGAsYHg/s1280/Diapositiva8.PNG)
 
 ## Validación con al menos 5 usuarios.
-`vision`
+![](https://1.bp.blogspot.com/-guynw-POvSs/XulQ9Lz5ziI/AAAAAAAAbFI/-80lM7i7oOED_u4m8Oh9Xi1P8eucrzywQCK4BGAsYHg/s1280/Diapositiva7.PNG)
+![](https://1.bp.blogspot.com/-jNPzX0kQOyI/XulQ86i8ZHI/AAAAAAAAbFE/Sh-4AbGHon0IDAklIBDhWjaNbCLgOh-WACK4BGAsYHg/s1280/Diapositiva6.PNG)
 
 ## Pitch de Identificación del problema a resolver (22/Jun-26/Jun):
 
