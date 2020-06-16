@@ -18,4 +18,3 @@ Informe: Declaración del problema e identificación de la solución - Tablero S
 
 Módulos Responsables:  IR
 
-![](https://1.bp.blogspot.com/-Abw2pPrkysY/XuJ73KcoMOI/AAAAAAAAaoQ/H9FXAlGf9mMFnaE_KVTQmHcKiB8AlXRGgCK4BGAsYHg/s1890/Diapositiva1.jpg)
