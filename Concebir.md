@@ -32,6 +32,8 @@ Con todo el tema del coronavirus y la cuarentena obligatoria hay un gran défici
 # Validación con al menos 5 usuarios.
 ![](https://1.bp.blogspot.com/-guynw-POvSs/XulQ9Lz5ziI/AAAAAAAAbFI/-80lM7i7oOED_u4m8Oh9Xi1P8eucrzywQCK4BGAsYHg/s1280/Diapositiva7.PNG)
 ![](https://1.bp.blogspot.com/-jNPzX0kQOyI/XulQ86i8ZHI/AAAAAAAAbFE/Sh-4AbGHon0IDAklIBDhWjaNbCLgOh-WACK4BGAsYHg/s1280/Diapositiva6.PNG)
+![](https://1.bp.blogspot.com/-DrIUxrEM0SI/Xul1e9SYwUI/AAAAAAAAbHE/-R_KxDfqBSQpS5O_OgC0sJXqaVJM617dwCK4BGAsYHg/d/Diapositiva9.PNG)
+![](https://1.bp.blogspot.com/-6cxt4jb7-fU/Xul1ehWVoxI/AAAAAAAAbHA/Fi1YQ1KR_LAnBHX-ZOtZsDwNPHwbGbxtgCK4BGAsYHg/d/Diapositiva8.PNG)
 
 # Pitch de Identificación del problema a resolver (22/Jun-26/Jun):
 
