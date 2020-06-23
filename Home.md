@@ -1,6 +1,6 @@
 # Learn with us
 
-Es un aplicativo para la enseñanza general, que complementa la educación básica de las instituciones educativas, permitiendo al estudiante mejorar su aprendizaje, a través de contenido interactivo y didáctico de las diversas asignaturas.
+Es un aplicativo para la enseñanza general, que complementa la educación básica de las instituciones educativas, permitiendo al estudiante mejorar su aprendizaje, a través de contenido interactivo y didáctico de las diversas asignaturas que contiene.
 
 ### Autores:
 
