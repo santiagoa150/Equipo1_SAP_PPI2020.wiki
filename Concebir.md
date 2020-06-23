@@ -38,6 +38,8 @@ Con todo el tema del covid-19 y la cuarentena obligatoria hay un gran déficit e
 ![](https://1.bp.blogspot.com/-6cxt4jb7-fU/Xul1ehWVoxI/AAAAAAAAbHA/Fi1YQ1KR_LAnBHX-ZOtZsDwNPHwbGbxtgCK4BGAsYHg/d/Diapositiva8.PNG)
 ![](https://1.bp.blogspot.com/-3n4hlmPP29c/XvJicxY-3fI/AAAAAAAAbfg/Ud3EXSGlSpgpOMGaFqO1bI2k5AVw1qFWQCK4BGAsYHg/s1280/Diapositiva6.PNG)
 ![](https://1.bp.blogspot.com/-OjYGmijKFNQ/XvJicg-Ty4I/AAAAAAAAbfc/79ccGajpCuQX02068Z-XBhPgDgT-WhAvgCK4BGAsYHg/d/Diapositiva5.PNG)
+![](https://1.bp.blogspot.com/-IXxdATpE4qs/XvJrVVQuwvI/AAAAAAAAbg8/44uR2XfkBMAQNtCP1PNOnHkr-8mCbr0dQCK4BGAsYHg/d/Diapositiva7.PNG)
+![](https://1.bp.blogspot.com/-hPd6BHCWQuY/XvJrVrw3y7I/AAAAAAAAbhA/eHNyUeJxipQpOI43NGpm9T9h8QBqzAUogCK4BGAsYHg/d/Diapositiva8.PNG)
 
 # Pitch de Identificación del problema a resolver (22/Jun-26/Jun):
 
