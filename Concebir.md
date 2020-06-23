@@ -25,9 +25,7 @@ Con todo el tema del covid-19 y la cuarentena obligatoria hay un gran déficit e
 
 ![](https://1.bp.blogspot.com/-I56fKLcx_50/XulQ8qCA5mI/AAAAAAAAbFA/UvALY97pboICIEPzwV1s8KnQD6c72XxXwCK4BGAsYHg/d/Diapositiva5.PNG)
 
-![](https://1.bp.blogspot.com/-3n4hlmPP29c/XvJicxY-3fI/AAAAAAAAbfg/Ud3EXSGlSpgpOMGaFqO1bI2k5AVw1qFWQCK4BGAsYHg/s1280/Diapositiva6.PNG)
 
-![](https://1.bp.blogspot.com/-OjYGmijKFNQ/XvJicg-Ty4I/AAAAAAAAbfc/79ccGajpCuQX02068Z-XBhPgDgT-WhAvgCK4BGAsYHg/d/Diapositiva5.PNG)
 
 # Visión del Producto:
 
@@ -38,6 +36,8 @@ Con todo el tema del covid-19 y la cuarentena obligatoria hay un gran déficit e
 ![](https://1.bp.blogspot.com/-jNPzX0kQOyI/XulQ86i8ZHI/AAAAAAAAbFE/Sh-4AbGHon0IDAklIBDhWjaNbCLgOh-WACK4BGAsYHg/s1280/Diapositiva6.PNG)
 ![](https://1.bp.blogspot.com/-DrIUxrEM0SI/Xul1e9SYwUI/AAAAAAAAbHE/-R_KxDfqBSQpS5O_OgC0sJXqaVJM617dwCK4BGAsYHg/d/Diapositiva9.PNG)
 ![](https://1.bp.blogspot.com/-6cxt4jb7-fU/Xul1ehWVoxI/AAAAAAAAbHA/Fi1YQ1KR_LAnBHX-ZOtZsDwNPHwbGbxtgCK4BGAsYHg/d/Diapositiva8.PNG)
+![](https://1.bp.blogspot.com/-3n4hlmPP29c/XvJicxY-3fI/AAAAAAAAbfg/Ud3EXSGlSpgpOMGaFqO1bI2k5AVw1qFWQCK4BGAsYHg/s1280/Diapositiva6.PNG)
+![](https://1.bp.blogspot.com/-OjYGmijKFNQ/XvJicg-Ty4I/AAAAAAAAbfc/79ccGajpCuQX02068Z-XBhPgDgT-WhAvgCK4BGAsYHg/d/Diapositiva5.PNG)
 
 # Pitch de Identificación del problema a resolver (22/Jun-26/Jun):
 
