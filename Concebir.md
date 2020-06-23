@@ -7,7 +7,7 @@
 
 # Diagrama de Espina de Pescado
 
-![](https://1.bp.blogspot.com/-12odqFScXAY/XujyB0A5kPI/AAAAAAAAbCw/osidqf4kjh8pBiv2-hGgPuhWqmEBOUUKgCK4BGAsYHg/s1280/image.png)
+![](https://1.bp.blogspot.com/-7jXQ2o30d_g/XvJikdex6_I/AAAAAAAAbf0/GmSqina1PgQoQf-RX1NB5jC6WTDGdl3zQCK4BGAsYHg/d/image.png)
 
 # Declaración de la situación del problema:
 
@@ -24,6 +24,10 @@ Con todo el tema del covid-19 y la cuarentena obligatoria hay un gran déficit e
 ![](https://1.bp.blogspot.com/-vLjz1t3FXnE/XulQ8dvXjEI/AAAAAAAAbE8/DoH0Klco5Fgx7vHneR4N3iOBqiNynM6DACK4BGAsYHg/s1280/Diapositiva4.PNG)
 
 ![](https://1.bp.blogspot.com/-I56fKLcx_50/XulQ8qCA5mI/AAAAAAAAbFA/UvALY97pboICIEPzwV1s8KnQD6c72XxXwCK4BGAsYHg/d/Diapositiva5.PNG)
+
+![](https://1.bp.blogspot.com/-3n4hlmPP29c/XvJicxY-3fI/AAAAAAAAbfg/Ud3EXSGlSpgpOMGaFqO1bI2k5AVw1qFWQCK4BGAsYHg/s1280/Diapositiva6.PNG)
+
+![](https://1.bp.blogspot.com/-OjYGmijKFNQ/XvJicg-Ty4I/AAAAAAAAbfc/79ccGajpCuQX02068Z-XBhPgDgT-WhAvgCK4BGAsYHg/d/Diapositiva5.PNG)
 
 # Visión del Producto:
 
