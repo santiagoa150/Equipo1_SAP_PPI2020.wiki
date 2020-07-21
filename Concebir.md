@@ -39,5 +39,4 @@ Con todo el tema del covid-19 y la cuarentena obligatoria hay un gran déficit e
 ![](https://1.bp.blogspot.com/-IXxdATpE4qs/XvJrVVQuwvI/AAAAAAAAbg8/44uR2XfkBMAQNtCP1PNOnHkr-8mCbr0dQCK4BGAsYHg/d/Diapositiva7.PNG)
 ![](https://1.bp.blogspot.com/-hPd6BHCWQuY/XvJrVrw3y7I/AAAAAAAAbhA/eHNyUeJxipQpOI43NGpm9T9h8QBqzAUogCK4BGAsYHg/d/Diapositiva8.PNG)
 
-#Prototipo sucio
-https://marvelapp.com/efjjdj0/screen/70832759
+
