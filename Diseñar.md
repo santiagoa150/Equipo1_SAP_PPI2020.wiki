@@ -1,5 +1,5 @@
 ## Prototipo sucio o de baja fidelidad.
-https://marvelapp.com/prototype/efjjdj0/screen/70832725
+https://marvelapp.com/prototype/efjjdj0
 
 ## Prototipo media fidelidad.
 https://wireframe.cc/pro/pp/ff899e184361576
