@@ -10,8 +10,7 @@ https://wireframe.cc/pro/pp/151d78c57362422
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">    
 </head>
 
 <body style="margin: 0px;">
