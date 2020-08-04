@@ -89,17 +89,17 @@ https://wireframe.cc/pro/pp/151d78c57362422
             <td style="border: solid black 1px;" rowspan="2">Quiero subir cursos propios de manera pública.</td>
             <td style="border: solid black 1px;" rowspan="2">Para que cualquier usuario de la aplicación pueda acceder a mi contenido.</td>
             <td style="border: solid black 1px;">1</td>
-            <td style="border: solid black 1px;">Los datos requeridos para públicar el curso están completos.</td>
+            <td style="border: solid black 1px;">Los datos requeridos para publicar el curso están completos.</td>
             <td style="border: solid black 1px;">El usuario relleno los contenidos adecuadamente.</td>
             <td style="border: solid black 1px;">Al presionar el botón "Publicar" el contenido se guardara el sistema.</td>
             <td style="border: solid black 1px;">El sistema publicara el curso en la sección de comunidad y agregara un apartado en "Cursos creados."</td>
         </tr>
         <tr style="font-size: 14px; order: solid black 1px;">
             <td style="border: solid black 1px;">2</td>
-            <td style="border: solid black 1px;">Los datos requeridos para públicar el cursos no están completos..</td>
+            <td style="border: solid black 1px;">Los datos requeridos para publicar el cursos no están completos..</td>
             <td style="border: solid black 1px;">El usuario no relleno los contenidos adecuadamente.</td>
-            <td style="border: solid black 1px;">Al presionar el bóton publicar.</td>
-            <td style="border: solid black 1px;">El sistema mostrara una alerta y no permitira públicar el curso.</td>
+            <td style="border: solid black 1px;">Al presionar el botón publicar.</td>
+            <td style="border: solid black 1px;">El sistema mostrara una alerta y no permitirá publicar el curso.</td>
         </tr>
         <tr style="font-size: 14px; border: solid black 1px;">
             <td style="border: solid black 1px;">5</td>
@@ -175,13 +175,13 @@ https://wireframe.cc/pro/pp/151d78c57362422
             <td style="border: solid black 1px;">Haber creado una clase.</td>
             <td style="border: solid black 1px;">El usuario quiere compartir el Id de una clase previamente creada.</td>
             <td style="border: solid black 1px;">Al presionar el icono de la Id.</td>
-            <td style="border: solid black 1px;">El sistema copiara la Id en el portapapeles para ser compartido más tarde.</td>
+            <td style="border: solid black 1px;">El sistema copiara la Id en el porta papeles para ser compartido más tarde.</td>
         </tr>
         <tr style="font-size: 14px; border: solid black 1px;">
             <td style="border: solid black 1px;">10</td>
             <td style="border: solid black 1px;">Como usuario.</td>
-            <td style="border: solid black 1px;">Quiero poder eliminir cursos o clases previamete creados.</td>
-            <td style="border: solid black 1px;">Para eliminar mi contendio de la página</td>
+            <td style="border: solid black 1px;">Quiero poder eliminar cursos o clases previamente creados.</td>
+            <td style="border: solid black 1px;">Para eliminar mi contenido de la página</td>
             <td style="border: solid black 1px;">1</td>
             <td style="border: solid black 1px;">Haber creado un curso o una clase previamente.</td>
             <td style="border: solid black 1px;">El usuario quiere borrar un curso o una clase que haya creado.</td>
@@ -197,13 +197,13 @@ https://wireframe.cc/pro/pp/151d78c57362422
             <td style="border: solid black 1px;">El usuario tiene espacio para crear clases.La clase o curso que se desea editar es pública y se quiere guardar en borrador.</td>
             <td style="border: solid black 1px;">El usuario quiere editar una clase o curso que ya ha creado anterior mente y es pública.</td>
             <td style="border: solid black 1px;">Al presionar el botón "Guardar en borrador".</td>
-            <td style="border: solid black 1px;">El sistema dara a escoger al usuario sobre si "Duplicarlo en borrador o eliminar el ya creado y guardarlo como borrador. "</td>
+            <td style="border: solid black 1px;">El sistema dará a escoger al usuario sobre si "Duplicarlo en borrador o eliminar el ya creado y guardarlo como borrador. "</td>
         </tr>
         <tr style="font-size: 14px; order: solid black 1px;">
             <td style="border: solid black 1px;">2</td>
             <td style="border: solid black 1px;">La clase o curso que se desea editar no es pública y se quiere guardar en borrador.</td>
             <td style="border: solid black 1px;">El usuario quiere editar una clase o curso que haya creado con anterioridad y no es pública</td>
-            <td style="border: solid black 1px;">El presionar el bóton el botón "Guardar en borrador".</td>
+            <td style="border: solid black 1px;">El presionar el botón el botón "Guardar en borrador".</td>
             <td style="border: solid black 1px;">El sistema sobrescribiera los datos.</td>
         </tr>
         <tr style="font-size: 14px; order: solid black 1px;">
@@ -234,6 +234,7 @@ https://wireframe.cc/pro/pp/151d78c57362422
     </table>
 </body>
 </html>
+
 ## Mapa de Historia de Usuario.
 
 ## Prototipo de alta fidelidad.
