@@ -5,6 +5,7 @@ https://marvelapp.com/prototype/efjjdj0
 https://wireframe.cc/pro/pp/151d78c57362422
 
 ## Historias de Usuario y Criterios de Aceptación.
+<!DOCTYPE HTML>
 <html lang="es">
 
 <head>
