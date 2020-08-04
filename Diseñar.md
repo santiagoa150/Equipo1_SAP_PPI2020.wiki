@@ -18,7 +18,7 @@ https://wireframe.cc/pro/pp/151d78c57362422
             <td style="border: solid black 1px;" colspan="5">Enunciado de la Historia</td>
             <td style="border: solid black 1px;" colspan="4">Criterios de Aceptación</td>
         </tr>
-        <tr style="font-size: 14px; border: solid black 1px; background-color: #8EA9DB">
+        <tr style="font-size: 14px; border: solid black 1px; background-color: #8EA9DB;">
             <td style="border: solid black 1px;">ID</td>
             <td style="border: solid black 1px;">Rol</td>
             <td style="border: solid black 1px;">Característica / Funcionalidad</td>
@@ -36,14 +36,14 @@ https://wireframe.cc/pro/pp/151d78c57362422
             <td style="border: solid black 1px;" rowspan="2">Para ser un usuario reconocido por el sistema.</td>
             <td style="border: solid black 1px;">1</td>
             <td style="border: solid black 1px;">Registro exitoso.</td>
-            <td style="border: solid black 1px;">Cuando los datos estan correctamenta ingresados.</td>
+            <td style="border: solid black 1px;">Cuando los datos están correctamente ingresados.</td>
             <td style="border: solid black 1px;">Al presionar el botón "Registrar" se validan los datos y son guardados en una base de datos.</td>
             <td style="border: solid black 1px;">El sistema da un mensaje de bienvenida y redirige al usuario a la página principal.</td>
         </tr>
         <tr style="font-size: 14px; order: solid black 1px;">
             <td style="border: solid black 1px;">1</td>
             <td style="border: solid black 1px;">Registro no exitoso.</td>
-            <td style="border: solid black 1px;">Cuando los datos no estan correctamenta ingresados o faltán datos.</td>
+            <td style="border: solid black 1px;">Cuando los datos no están correctamente ingresados o faltan datos.</td>
             <td style="border: solid black 1px;">Al presionar el botón "Registrar" se validan los datos y se encuentran inconsistencias.</td>
             <td style="border: solid black 1px;">El sistema muestra una alerta en los campos con información errada o incompleta.</td>
         </tr>
@@ -51,7 +51,7 @@ https://wireframe.cc/pro/pp/151d78c57362422
             <td style="border: solid black 1px;" rowspan="2">2</td>
             <td style="border: solid black 1px;" rowspan="2">Como usuario.</td>
             <td style="border: solid black 1px;" rowspan="2">Quiero poder editar mi información personal.</td>
-            <td style="border: solid black 1px;" rowspan="2">Para corregír datos mal ingresados.</td>
+            <td style="border: solid black 1px;" rowspan="2">Para corregir datos mal ingresados.</td>
             <td style="border: solid black 1px;">1</td>
             <td style="border: solid black 1px;">Dato por cambiar bien ingresado.</td>
             <td style="border: solid black 1px;">Cuando el campo editado cumple los requisitos del sistema.</td>
@@ -80,8 +80,8 @@ https://wireframe.cc/pro/pp/151d78c57362422
             <td style="border: solid black 1px;">2</td>
             <td style="border: solid black 1px;">El usuario no tiene espacio para cursos..</td>
             <td style="border: solid black 1px;">El usuario no puede ingresar a un curso debido a que no tiene espacios.</td>
-            <td style="border: solid black 1px;">Al presioar el curso no podrá ver el contenido de este.</td>
-            <td style="border: solid black 1px;">El sistema advertira de que debe terminar o salirse de un curso iniciado para poder comenzar uno nuevo.</td>
+            <td style="border: solid black 1px;">Al presionar el curso no podrá ver el contenido de este.</td>
+            <td style="border: solid black 1px;">El sistema advertirá de que debe terminar o salirse de un curso iniciado para poder comenzar uno nuevo.</td>
         </tr>
         <tr style="font-size: 14px; border: solid black 1px;">
             <td style="border: solid black 1px;" rowspan="2">4</td>
@@ -137,7 +137,7 @@ https://wireframe.cc/pro/pp/151d78c57362422
             <td style="border: solid black 1px;" rowspan="2">Para un mejor desarrollo de mis capacidades.</td>
             <td style="border: solid black 1px;">1</td>
             <td style="border: solid black 1px;">El usuario inicio el curso.</td>
-            <td style="border: solid black 1px;">El usuario comenzo o termino el curso del cual quiere resolver los ejercicios propuestos.</td>
+            <td style="border: solid black 1px;">El usuario comenzó o termino el curso del cual quiere resolver los ejercicios propuestos.</td>
             <td style="border: solid black 1px;">Al ingresar en los ejercicios propuestos.</td>
             <td style="border: solid black 1px;">El usuario mostrará la información y podrá solucionarlos correctamente.</td>
         </tr>
@@ -156,8 +156,8 @@ https://wireframe.cc/pro/pp/151d78c57362422
             <td style="border: solid black 1px;">1</td>
             <td style="border: solid black 1px;">El usuario tiene espacio para crear clases.</td>
             <td style="border: solid black 1px;">El usuario podrá crear la clase sin problemas.</td>
-            <td style="border: solid black 1px;">Al presionar el botón "Crear clase"..</td>
-            <td style="border: solid black 1px;">El sistema redirigira al usuario al editor de clases donde podrá "Editar, eliminar y públicar" los contenidos de está.</td>
+            <td style="border: solid black 1px;">Al presionar el botón "Crear clase".</td>
+            <td style="border: solid black 1px;">El sistema redirigirá al usuario al editor de clases donde podrá "Editar, eliminar y publicar" los contenidos de está.</td>
         </tr>
         <tr style="font-size: 14px; order: solid black 1px;">
             <td style="border: solid black 1px;">2</td>
@@ -204,14 +204,14 @@ https://wireframe.cc/pro/pp/151d78c57362422
             <td style="border: solid black 1px;">La clase o curso que se desea editar no es pública y se quiere guardar en borrador.</td>
             <td style="border: solid black 1px;">El usuario quiere editar una clase o curso que haya creado con anterioridad y no es pública</td>
             <td style="border: solid black 1px;">El presionar el bóton el botón "Guardar en borrador".</td>
-            <td style="border: solid black 1px;">El sistema sobreescribira los datos.</td>
+            <td style="border: solid black 1px;">El sistema sobrescribiera los datos.</td>
         </tr>
         <tr style="font-size: 14px; order: solid black 1px;">
             <td style="border: solid black 1px;">3</td>
             <td style="border: solid black 1px;">La clase o curso que se desea editar es pública y se quiere actualizar.</td>
             <td style="border: solid black 1px;">El usuario quiere editar una clase o curso que ya ha creado anterior mente y es pública.</td>
             <td style="border: solid black 1px;">Al presionar el botón "publicar".</td>
-            <td style="border: solid black 1px;">El sistema sobreescribira los datos.</td>
+            <td style="border: solid black 1px;">El sistema sobrescribiera los datos.</td>
         </tr>
         <tr style="font-size: 14px; order: solid black 1px;">
             <td style="border: solid black 1px;">4</td>
@@ -227,15 +227,14 @@ https://wireframe.cc/pro/pp/151d78c57362422
             <td style="border: solid black 1px;">Para una mayor comodidad a la hora de aprender.</td>
             <td style="border: solid black 1px;">1</td>
             <td style="border: solid black 1px;">Haber iniciado el curso.</td>
-            <td style="border: solid black 1px;">Cuando el usuario este cansado como nosotros a las 11pm con hambre y sueño corregiendo esta actividad y con un examen al día siguiente,otra actividad faltante de media técnica y más actividades pendientes y quiera guardar un curso iniciado.</td>
-            <td style="border: solid black 1px;">Al presionar el botón "Guarduar".</td>
+            <td style="border: solid black 1px;">Cuando el usuario este cansado como nosotros a las 11pm con hambre y sueño corrigiendo esta actividad y con un examen al día siguiente,otra actividad faltante de media técnica y más actividades pendientes y quiera guardar un curso iniciado.</td>
+            <td style="border: solid black 1px;">Al presionar el botón "Guardar".</td>
             <td style="border: solid black 1px;">El sistema guardará el proceso del curso</td>
         </tr>
-
     </table>
 </body>
-
 </html>
+
 ## Mapa de Historia de Usuario.
 
 ## Prototipo de alta fidelidad.
