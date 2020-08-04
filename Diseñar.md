@@ -232,7 +232,9 @@ https://wireframe.cc/pro/pp/151d78c57362422
             <td style="border: solid black 1px;">El sistema guardará el proceso del curso</td>
         </tr>
     </table>
+
 </body>
+
 </html>
 
 ## Mapa de Historia de Usuario.
