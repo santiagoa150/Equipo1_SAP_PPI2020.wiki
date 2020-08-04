@@ -14,7 +14,7 @@ https://wireframe.cc/pro/pp/151d78c57362422
 
 <body style="margin: 0px;">
     <table>
-        <tr style="font-size: 18px;  background-color: #757171;">
+        <tr style="font-size: 18px;  background-color: #757171">
             <td style="border: solid black 1px;" colspan="5">Enunciado de la Historia</td>
             <td style="border: solid black 1px;" colspan="4">Criterios de Aceptación</td>
         </tr>
