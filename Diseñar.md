@@ -6,11 +6,8 @@ https://wireframe.cc/pro/pp/151d78c57362422
 
 ## Historias de Usuario y Criterios de Aceptación.
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-</head>
-
 <body style="margin: 0px;">
+
     <table>
         <tr style="font-size: 18px;  background-color: #757171;">
             <td style="border: solid black 1px;" colspan="5">Enunciado de la Historia</td>
@@ -234,7 +231,6 @@ https://wireframe.cc/pro/pp/151d78c57362422
 </body>
 
 </html>
-
 ## Mapa de Historia de Usuario.
 
 ## Prototipo de alta fidelidad.
