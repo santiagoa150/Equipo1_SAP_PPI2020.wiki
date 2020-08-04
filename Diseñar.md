@@ -5,7 +5,17 @@ https://marvelapp.com/prototype/efjjdj0
 https://wireframe.cc/pro/pp/151d78c57362422
 
 ## Historias de Usuario y Criterios de Aceptación.
-    <table style="border: solid black 1px; text-align: center;">
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body style="margin: 0px;">
+    <table>
         <tr style="font-size: 18px;  background-color: #757171;">
             <td style="border: solid black 1px;" colspan="5">Enunciado de la Historia</td>
             <td style="border: solid black 1px;" colspan="4">Criterios de Aceptación</td>
@@ -225,6 +235,9 @@ https://wireframe.cc/pro/pp/151d78c57362422
         </tr>
 
     </table>
+</body>
+
+</html>
 
 ## Mapa de Historia de Usuario.
 
