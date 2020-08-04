@@ -5,16 +5,16 @@ https://marvelapp.com/prototype/efjjdj0
 https://wireframe.cc/pro/pp/151d78c57362422
 
 ## Historias de Usuario y Criterios de Aceptación.
-<!DOCTYPE html>
 <html lang="es">
 
 <head>
     <meta charset="UTF-8">
-</head>
+    <link rel="shortcut icon" href="https://image.shutterstock.com/image-photo/white-transparent-leaf-on-mirror-260nw-1029171697.jpg" type="image/x-icon">
+</head> 
 
 <body style="margin: 0px;">
     <table>
-        <tr style="background-color: #757171;">
+        <tr style="font-size: 18px;  background-color: #757171;">
             <td style="border: solid black 1px;" colspan="5">Enunciado de la Historia</td>
             <td style="border: solid black 1px;" colspan="4">Criterios de Aceptación</td>
         </tr>
