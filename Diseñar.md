@@ -4,6 +4,11 @@ https://marvelapp.com/prototype/efjjdj0
 ## Prototipo media fidelidad.
 https://wireframe.cc/pro/pp/151d78c57362422
 
+## Prototipo de alta fidelidad.
+https://marvelapp.com/prototype/5c67gc8
+
+## Mapa de Historia de Usuario.
+
 ## Historias de Usuario y Criterios de Aceptación.
 <html lang="es">
 
@@ -159,9 +164,7 @@ https://wireframe.cc/pro/pp/151d78c57362422
         </tr>
         <tr style="font-size: 14px; border: solid black 1px;">
             <td style="border: solid black 1px;">10</td>
-            <td style="border: solid black 1px;">Como usuario.</td>
-            <td style="border: solid black 1px;">Quiero poder eliminar cursos o clases previamente creados.</td>
-            <td style="border: solid black 1px;">Para eliminar mi contenido de la página</td>
+            <td style="border: solid black 1px;">Como usuario quiero poder eliminar cursos o clases previamente creados para eliminar mi contenido de la página.</td>
             <td style="border: solid black 1px;">1</td>
             <td style="border: solid black 1px;">Haber creado un curso o una clase previamente.</td>
             <td style="border: solid black 1px;">El usuario quiere borrar un curso o una clase que haya creado.</td>
@@ -210,9 +213,3 @@ https://wireframe.cc/pro/pp/151d78c57362422
     </table>
 </body>
 </html>
-
-
-## Mapa de Historia de Usuario.
-
-## Prototipo de alta fidelidad.
-https://marvelapp.com/prototype/5c67gc8
