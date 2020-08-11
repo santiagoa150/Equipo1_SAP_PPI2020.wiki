@@ -262,7 +262,7 @@
             <td style="text-align: center; border: solid black 1px;" colspan="5">Validación 1</td>
         </tr>
         <tr>
-            <td style="border: solid black 1px;">Nombre del usuario</td>
+            <td><span  style="border: solid black 1px;">Nombre del usuario</span></td>
             <td style="border: solid black 1px;">Cargo</td>
             <td style="border: solid black 1px;">¿Soluciona el problema de forma clara?</td>
             <td style="border: solid black 1px;">¿Que sugerencias tiene?¿Es fácil de usar?</td>
