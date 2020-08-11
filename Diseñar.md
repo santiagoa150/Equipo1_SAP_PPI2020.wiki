@@ -1,3 +1,29 @@
+## Prototipos
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <table>
+       <tr style="font-size: 18px;  background-color: #8EA9DB;">
+           <td style="border: solid black 1px;" colspan="3">Prototipos</td>
+       </tr> 
+       <tr>
+           <td style="border: solid black 1px;">Baja fidelidad</td>
+           <td style="border: solid black 1px;">Media fidelidad</td>
+           <td style="border: solid black 1px;">Alta fidelidad</td>
+       </tr>
+       <tr>
+           <td style="border: solid black 1px;"><a style="text-decoration: none; color: black;" href="https://marvelapp.com/prototype/efjjdj0">Click para ver</a></td>
+           <td style="border: solid black 1px;"><a style="text-decoration: none; color: black;"href="https://wireframe.cc/pro/pp/151d78c57362422">Click para ver</a></td>
+           <td style="border: solid black 1px;"><a style="text-decoration: none; color: black;"href="https://marvelapp.com/prototype/5c67gc8">Click para ver</a></td>
+       </tr>
+    </table>
+</body>
+</html>
+
+
 ## Prototipo sucio o de baja fidelidad.
 https://marvelapp.com/prototype/efjjdj0
 
