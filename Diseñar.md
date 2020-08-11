@@ -302,6 +302,26 @@
                     src="https://1.bp.blogspot.com/-YWuV_LTlA1E/XzLSQ14ZDHI/AAAAAAAAO-Q/6PlG7rJcD9ACskPpAQF2aHsqqtYIFzq3QCLcBGAsYHQ/s640/Dora.jpg">
             </td>
         </tr>
+        <tr style="font-size: 18px;  background-color: #8EA9DB;">
+            <td style="text-align: center; border: solid black 1px;" colspan="5">Validación 3</td>
+        </tr>
+        <tr>
+            <td style="border: solid black 1px;">Nombre del usuario</td>
+            <td style="border: solid black 1px;">Cargo</td>
+            <td style="border: solid black 1px;">¿Soluciona el problema de forma clara?</td>
+            <td style="border: solid black 1px;">¿Que sugerencias tiene?¿Es fácil de usar?</td>
+            <td style="border: solid black 1px;"> Firma</td>
+        </tr>
+        <tr>
+            <td style="border: solid black 1px;">Luz Edie Ruiz</td>
+            <td style="border: solid black 1px;">Tutora</td>
+            <td style="border: solid black 1px;">La información es clara y sencilla, vi que tiene elementos basicos que ayudan a desarrollar información de los cursos.</td>
+            <td style="border: solid black 1px;">Que el curso tenga un pequeño Quiz de lo aprendido del tema que se está desarrollando al final.
+            </td>
+            <td style="border: solid black 1px;"><img style="width: 200px; height: 100px;"
+                    src="https://1.bp.blogspot.com/-4NIOTY2MDMY/XzL72rZiTKI/AAAAAAAAO_k/Fi_SfdAvKUsFTd4qYdqNJdsCjqLFrSYRACLcBGAsYHQ/s640/IMG_20200811_150506.jpg">
+            </td>
+        </tr>
     </table>
 </body>
 
