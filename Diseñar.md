@@ -60,7 +60,7 @@
 </head> 
 
 <body style="margin: 0px;">
-    <table id="table1">
+    <table>
         <tr style="font-size: 18px;  background-color: #757171;">
             <td style="border: solid black 1px;" colspan="2">Enunciado de la Historia</td>
             <td style="border: solid black 1px;" colspan="5">Criterios de Aceptación</td>
@@ -138,21 +138,6 @@
             <td style="border: solid black 1px;">Al presionar el botón publicar.</td>
             <td style="border: solid black 1px;">El sistema mostrara una alerta y no permitirá publicar el curso.</td>
         </tr>
-    </table>
-    <table id="table2" style="display: none;">
-        <tr style="font-size: 18px;  background-color: #757171;">
-            <td style="border: solid black 1px;" colspan="2">Enunciado de la Historia</td>
-            <td style="border: solid black 1px;" colspan="5">Criterios de Aceptación</td>
-        </tr>
-        <tr style="font-size: 14px; border: solid black 1px; background-color: #8EA9DB;">
-            <td style="border: solid black 1px;">ID</td>
-            <td  style="border: solid black 1px; ">Historia de usuario          </td>
-            <td style="border: solid black 1px;">Escenario</td>
-            <td style="border: solid black 1px;">Criterio de Aceptación</td>
-            <td style="border: solid black 1px;">Contexto</td>
-            <td style="border: solid black 1px;">Evento</td>
-            <td style="border: solid black 1px;">Resultado / Comportamiento esperado</td>
-        </tr>
         <tr style="font-size: 14px; border: solid black 1px;">
             <td style="border: solid black 1px;">5</td>
             <td style="border: solid black 1px;">Como usuario quiero guardar como borrador un curso en proceso para una mayor comodidad a la hora de crearlo.</td>
@@ -209,21 +194,6 @@
             <td style="border: solid black 1px;">El usuario no podrá crear la clase.</td>
             <td style="border: solid black 1px;">Al presionar el botón "Crear clase".</td>
             <td style="border: solid black 1px;">El sistema enviará una alerta.</td>
-        </tr>
-    </table>
-    <table id="table3" style="display: none;">
-        <tr style="font-size: 18px;  background-color: #757171;">
-            <td style="border: solid black 1px;" colspan="2">Enunciado de la Historia</td>
-            <td style="border: solid black 1px;" colspan="5">Criterios de Aceptación</td>
-        </tr>
-        <tr style="font-size: 14px; border: solid black 1px; background-color: #8EA9DB;">
-            <td style="border: solid black 1px;">ID</td>
-            <td  style="border: solid black 1px; ">Historia de usuario          </td>
-            <td style="border: solid black 1px;">Escenario</td>
-            <td style="border: solid black 1px;">Criterio de Aceptación</td>
-            <td style="border: solid black 1px;">Contexto</td>
-            <td style="border: solid black 1px;">Evento</td>
-            <td style="border: solid black 1px;">Resultado / Comportamiento esperado</td>
         </tr>
         <tr style="font-size: 14px; border: solid black 1px;">
             <td style="border: solid black 1px;">9</td>
@@ -283,30 +253,8 @@
             <td style="border: solid black 1px;">El sistema guardará el proceso del curso</td>
         </tr>
     </table>
-
-    <button onclick="Cambiar()">Tabla1</button>
-    <button onclick="Cambiar2()">Tabla2</button>
-    <button onclick="Cambiar3()">Tabla3</button>
-    <script>
-        function Cambiar(){
-            document.getElementById("table1").style.display = "block";
-            document.getElementById("table2").style.display = "none";
-            document.getElementById("table3").style.display = "none";
-        }
-        function Cambiar2(){
-            document.getElementById("table1").style.display = "none";
-            document.getElementById("table2").style.display = "block";
-            document.getElementById("table3").style.display = "none";
-        }
-        function Cambiar3(){
-            document.getElementById("table1").style.display = "none";
-            document.getElementById("table2").style.display = "none";
-            document.getElementById("table3").style.display = "block";
-        }
-    </script>
 </body>
 </html>
-
 ***
 
 ## Validación con 5 usuarios
