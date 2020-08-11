@@ -272,7 +272,7 @@
             <td style="text-align: center; border: solid black 1px;" colspan="5">Validación 1</td>
         </tr>
         <tr>
-            <td><span  style="border: solid black 1px;">Nombre del usuario</span></td>
+            <td style="border: solid black 1px;">Nombre del usuario</td>
             <td style="border: solid black 1px;">Cargo</td>
             <td style="border: solid black 1px;">¿Soluciona el problema de forma clara?</td>
             <td style="border: solid black 1px;">¿Que sugerencias tiene?¿Es fácil de usar?</td>
@@ -330,6 +330,26 @@
             </td>
             <td style="border: solid black 1px;"><img style="width: 200px; height: 100px;"
                     src="https://1.bp.blogspot.com/-4NIOTY2MDMY/XzL72rZiTKI/AAAAAAAAO_k/Fi_SfdAvKUsFTd4qYdqNJdsCjqLFrSYRACLcBGAsYHQ/s640/IMG_20200811_150506.jpg">
+            </td>
+        </tr>
+        <tr style="font-size: 18px;  background-color: #8EA9DB;">
+            <td style="text-align: center; border: solid black 1px;" colspan="5">Validación 4</td>
+        </tr>
+        <tr>
+            <td style="border: solid black 1px;">Nombre del usuario</td>
+            <td style="border: solid black 1px;">Cargo</td>
+            <td style="border: solid black 1px;">¿Soluciona el problema de forma clara?</td>
+            <td style="border: solid black 1px;">¿Que sugerencias tiene?¿Es fácil de usar?</td>
+            <td style="border: solid black 1px;"> Firma</td>
+        </tr>
+        <tr>
+            <td style="border: solid black 1px;">Sebastian Areiza Montaño</td>
+            <td style="border: solid black 1px;">Estudiante de decimo grado</td>
+            <td style="border: solid black 1px;">Llenar más la aplicación, en estos momentos está incompleta, pero se que se le agregaran algunas cosas más.</td>
+            <td style="border: solid black 1px;">El prototipo está bien, es divertido e interactivo.
+            </td>
+            <td style="border: solid black 1px;"><img style="width: 200px; height: 100px;"
+                    src="https://1.bp.blogspot.com/-051DIEajMXQ/XzMGGRDC_bI/AAAAAAAAO_8/2OuQl5tss8cNd01df68qDxhSi6VMYUMMQCLcBGAsYHQ/d/WhatsApp%2BImage%2B2020-08-11%2Bat%2B3.56.02%2BPM.jpeg">
             </td>
         </tr>
     </table>
