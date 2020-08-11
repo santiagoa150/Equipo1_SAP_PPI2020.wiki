@@ -23,16 +23,6 @@
 </body>
 </html>
 
-
-## Prototipo sucio o de baja fidelidad.
-https://marvelapp.com/prototype/efjjdj0
-
-## Prototipo media fidelidad.
-https://wireframe.cc/pro/pp/151d78c57362422
-
-## Prototipo de alta fidelidad.
-https://marvelapp.com/prototype/5c67gc8
-
 ## Mapa de Historia de Usuario.
 
 ## Historias de Usuario y Criterios de Aceptación.
