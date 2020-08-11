@@ -24,32 +24,6 @@
 </html>
 
 ## Mapa de Historia de Usuario.
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <style>
-    </style>
-</head>
-<body>
-    <table>
-        <tr>
-            <td><div style="width: 100px; height: 100px;">Acceso de usuarios</div></td>
-            <td><div style="width: 100px; height: 100px;"></div></td>
-        </tr>
-        <tr>
-            <td><div style="width: 100px; height: 100px;">Login en la página</div></td>  
-            <td><div style="width: 100px; height: 100px;">Registro en la pagina</div></td>
-        </tr>
-        <tr>
-            
-        </tr>
-        <tr>
-
-        </tr>
-    </table>
-    
-</body>
-</html>
 
 ## Historias de Usuario y Criterios de Aceptación.
 <html lang="es">
