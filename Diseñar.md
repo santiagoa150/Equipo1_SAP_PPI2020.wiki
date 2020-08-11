@@ -253,6 +253,9 @@
             <td style="border: solid black 1px;">El sistema guardará el proceso del curso</td>
         </tr>
     </table>
+    <div style="background-color: red;">
+        <p>hola</p>
+    </div>
 </body>
 </html>
 ***
