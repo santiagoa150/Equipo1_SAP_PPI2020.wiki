@@ -29,7 +29,7 @@
     <meta charset="UTF-8">
 </head>
 <body>
-   <img  src="https://1.bp.blogspot.com/-Coe6r_R-06g/XzLkzjPUMRI/AAAAAAAAO-0/Ro9C5s4ycMkERqGGDasGlYXmyyPoqs-7ACLcBGAsYHQ/d/Diapositiva1.PNG">
+   <img  width="3000px" src="https://1.bp.blogspot.com/-Coe6r_R-06g/XzLkzjPUMRI/AAAAAAAAO-0/Ro9C5s4ycMkERqGGDasGlYXmyyPoqs-7ACLcBGAsYHQ/d/Diapositiva1.PNG">
 </body>
 </html>
 
