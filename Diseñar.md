@@ -231,3 +231,60 @@
 </html>
 
 ## Validación con 5 usuarios
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+</head>
+
+<body>
+    <table>
+        <tr style="font-size: 18px;  background-color: #8EA9DB;">
+            <td style="text-align: center; border: solid black 1px;" colspan="5">Validación 1</td>
+        </tr>
+        <tr>
+            <td style="border: solid black 1px;">Nombre del usuario</td>
+            <td style="border: solid black 1px;">Cargo</td>
+            <td style="border: solid black 1px;">¿Soluciona el problema de forma clara?</td>
+            <td style="border: solid black 1px;">¿Que sugerencias tiene?¿Es fácil de usar?</td>
+            <td style="border: solid black 1px;"> Firma</td>
+        </tr>
+        <tr>
+            <td style="border: solid black 1px;">Raúl Granda</td>
+            <td style="border: solid black 1px;">Docente</td>
+            <td style="border: solid black 1px;">Si</td>
+            <td style="border: solid black 1px;">Que lo lleven a cabo porque es muy interesante y se entendió muy bien.
+            </td>
+            <td style="border: solid black 1px;"><img style="width: 200px; height: 100px;"
+                    src="https://1.bp.blogspot.com/-V7IhraLeNEU/XzLQoboj2FI/AAAAAAAAO-E/EbmkAMrnrHETTRllZR0l_fKoqP14NfYoACLcBGAsYHQ/s506/Screenshot_2020-08-11-12-01-46-912_cn.wps.xiaomi.abroad.lite.jpg">
+            </td>
+        </tr>
+        <tr style="font-size: 18px;  background-color: #8EA9DB;">
+            <td style="text-align: center; border: solid black 1px;" colspan="5">Validación 2</td>
+        </tr>
+        <tr>
+            <td style="border: solid black 1px;">Nombre del usuario</td>
+            <td style="border: solid black 1px;">Cargo</td>
+            <td style="border: solid black 1px;">¿Soluciona el problema de forma clara?</td>
+            <td style="border: solid black 1px;">¿Que sugerencias tiene?¿Es fácil de usar?</td>
+            <td style="border: solid black 1px;"> Firma</td>
+        </tr>
+        <tr>
+            <td style="border: solid black 1px;">Dora C. Álvarez Garcia</td>
+            <td style="border: solid black 1px;">Docente</td>
+            <td style="border: solid black 1px;">Mediante la exploracion del prototipo se puede destacar que es de facil
+                acceso, se puede pasar de un sitio a otro teniendo una ruta clara la cual finalmente pretende solucionar
+                la inquietud que se tenga o la informacion que se busque.</td>
+            <td style="border: solid black 1px;">Es facil de usar, hasta el momento agradable a la vista, me imagino que
+                al tener el resto de informacion, imágenes, videos, enlaces sera mucho mas completo y dfinitivamente
+                util para las personas que puedan acceder a el.
+            </td>
+            <td style="border: solid black 1px;"><img style="width: 200px; height: 100px;"
+                    src="https://1.bp.blogspot.com/-YWuV_LTlA1E/XzLSQ14ZDHI/AAAAAAAAO-Q/6PlG7rJcD9ACskPpAQF2aHsqqtYIFzq3QCLcBGAsYHQ/s640/Dora.jpg">
+            </td>
+        </tr>
+    </table>
+</body>
+
+</html>
