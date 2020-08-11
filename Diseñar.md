@@ -15,14 +15,12 @@ https://wireframe.cc/pro/pp/151d78c57362422
 <body style="margin: 0px;">
     <table>
         <tr style="font-size: 18px;  background-color: #757171;">
-            <td style="border: solid black 1px;" colspan="5">Enunciado de la Historia</td>
-            <td style="border: solid black 1px;" colspan="4">Criterios de Aceptación</td>
+            <td style="border: solid black 1px;" colspan="2">Enunciado de la Historia</td>
+            <td style="border: solid black 1px;" colspan="5">Criterios de Aceptación</td>
         </tr>
         <tr style="font-size: 14px; border: solid black 1px; background-color: #8EA9DB;">
             <td style="border: solid black 1px;">ID</td>
-            <td style="border: solid black 1px;">Rol</td>
-            <td style="border: solid black 1px;">Característica / Funcionalidad</td>
-            <td style="border: solid black 1px;">Razón / Resultado</td>
+            <td  style="border: solid black 1px; ">Historia de usuario          </td>
             <td style="border: solid black 1px;">Escenario</td>
             <td style="border: solid black 1px;">Criterio de Aceptación</td>
             <td style="border: solid black 1px;">Contexto</td>
@@ -31,9 +29,7 @@ https://wireframe.cc/pro/pp/151d78c57362422
         </tr>
         <tr style="font-size: 14px; border: solid black 1px;">
             <td style="border: solid black 1px;" rowspan="2">1</td>
-            <td style="border: solid black 1px;" rowspan="2">Como un usuario nuevo en la aplicación.</td>
-            <td style="border: solid black 1px;" rowspan="2">Quiero registrar mis datos personales.</td>
-            <td style="border: solid black 1px;" rowspan="2">Para ser un usuario reconocido por el sistema.</td>
+            <td  style="border: solid black 1px;" rowspan="2">Como un usuario nuevo en la aplicación quiero registrar mis datos personales para ser un usuario reconocido por el sistema.</td>
             <td style="border: solid black 1px;">1</td>
             <td style="border: solid black 1px;">Registro exitoso.</td>
             <td style="border: solid black 1px;">Cuando los datos están correctamente ingresados.</td>
@@ -41,7 +37,7 @@ https://wireframe.cc/pro/pp/151d78c57362422
             <td style="border: solid black 1px;">El sistema da un mensaje de bienvenida y redirige al usuario a la página principal.</td>
         </tr>
         <tr style="font-size: 14px; order: solid black 1px;">
-            <td style="border: solid black 1px;">1</td>
+            <td style="border: solid black 1px;">2</td>
             <td style="border: solid black 1px;">Registro no exitoso.</td>
             <td style="border: solid black 1px;">Cuando los datos no están correctamente ingresados o faltan datos.</td>
             <td style="border: solid black 1px;">Al presionar el botón "Registrar" se validan los datos y se encuentran inconsistencias.</td>
@@ -49,9 +45,7 @@ https://wireframe.cc/pro/pp/151d78c57362422
         </tr>
         <tr style="font-size: 14px; border: solid black 1px;">
             <td style="border: solid black 1px;" rowspan="2">2</td>
-            <td style="border: solid black 1px;" rowspan="2">Como usuario.</td>
-            <td style="border: solid black 1px;" rowspan="2">Quiero poder editar mi información personal.</td>
-            <td style="border: solid black 1px;" rowspan="2">Para corregir datos mal ingresados.</td>
+            <td style="border: solid black 1px;" rowspan="2">Como usuario quiero poder editar mi información personal para corregir datos mal ingresados.</td>
             <td style="border: solid black 1px;">1</td>
             <td style="border: solid black 1px;">Dato por cambiar bien ingresado.</td>
             <td style="border: solid black 1px;">Cuando el campo editado cumple los requisitos del sistema.</td>
@@ -67,9 +61,7 @@ https://wireframe.cc/pro/pp/151d78c57362422
         </tr>
         <tr style="font-size: 14px; border: solid black 1px;">
             <td style="border: solid black 1px;" rowspan="2">3</td>
-            <td style="border: solid black 1px;" rowspan="2">Como usuario.</td>
-            <td style="border: solid black 1px;" rowspan="2">Quiero poder ingresar a un curso sea incrustado o de la comunidad.</td>
-            <td style="border: solid black 1px;" rowspan="2">Para reforzar mis conocimientos o aprender temas nuevos.</td>
+            <td style="border: solid black 1px;" rowspan="2">Como usuario quiero poder ingresar a un curso sea incrustado o de la comunidad para reforzar mis conocimientos o aprender temas nuevos.</td>
             <td style="border: solid black 1px;">1</td>
             <td style="border: solid black 1px;">El usuario tiene espacio de cursos iniciados.</td>
             <td style="border: solid black 1px;">El usuario podrá ingresar sin problemas.</td>
@@ -85,9 +77,7 @@ https://wireframe.cc/pro/pp/151d78c57362422
         </tr>
         <tr style="font-size: 14px; border: solid black 1px;">
             <td style="border: solid black 1px;" rowspan="2">4</td>
-            <td style="border: solid black 1px;" rowspan="2">Como usuario.</td>
-            <td style="border: solid black 1px;" rowspan="2">Quiero subir cursos propios de manera pública.</td>
-            <td style="border: solid black 1px;" rowspan="2">Para que cualquier usuario de la aplicación pueda acceder a mi contenido.</td>
+            <td style="border: solid black 1px;" rowspan="2">Como usuario quiero subir cursos propios de manera pública para que cualquier usuario de la aplicación pueda acceder a mi contenido.</td>
             <td style="border: solid black 1px;">1</td>
             <td style="border: solid black 1px;">Los datos requeridos para publicar el curso están completos.</td>
             <td style="border: solid black 1px;">El usuario relleno los contenidos adecuadamente.</td>
@@ -103,9 +93,7 @@ https://wireframe.cc/pro/pp/151d78c57362422
         </tr>
         <tr style="font-size: 14px; border: solid black 1px;">
             <td style="border: solid black 1px;">5</td>
-            <td style="border: solid black 1px;">Como usuario.</td>
-            <td style="border: solid black 1px;">Quiero guardar como borrador un curso en proceso.</td>
-            <td style="border: solid black 1px;">Para una mayor comodidad a la hora de crearlo.</td>
+            <td style="border: solid black 1px;">Como usuario quiero guardar como borrador un curso en proceso para una mayor comodidad a la hora de crearlo.</td>
             <td style="border: solid black 1px;">1</td>
             <td style="border: solid black 1px;">El borrador tíene como mínimo su título y la materia que enfoca.</td>
             <td style="border: solid black 1px;">El usuario ingresó correctamente los datos ya mencionados.</td>
@@ -114,9 +102,7 @@ https://wireframe.cc/pro/pp/151d78c57362422
         </tr>
         <tr style="font-size: 14px; border: solid black 1px;">
             <td style="border: solid black 1px;" rowspan="2">6</td>
-            <td style="border: solid black 1px;" rowspan="2">Como usuario.</td>
-            <td style="border: solid black 1px;" rowspan="2">Quiero calificar cursos de la comunidad.</td>
-            <td style="border: solid black 1px;" rowspan="2">Para dar legitimidad al contenido o lo contrario</td>
+            <td style="border: solid black 1px;" rowspan="2">Como usuario quiero calificar cursos de la comunidad para dar legitimidad al contenido o lo contrario.</td>
             <td style="border: solid black 1px;">1</td>
             <td style="border: solid black 1px;">El usuario ya termino el curso.</td>
             <td style="border: solid black 1px;">El usuario terminó el curso que desea calificar.</td>
@@ -132,9 +118,7 @@ https://wireframe.cc/pro/pp/151d78c57362422
         </tr>
         <tr style="font-size: 14px; border: solid black 1px;">
             <td style="border: solid black 1px;" rowspan="2">7</td>
-            <td style="border: solid black 1px;" rowspan="2">Como usuario.</td>
-            <td style="border: solid black 1px;" rowspan="2">Quiero poder solucionar ejercicios o practicas integradas o de la comunidad.</td>
-            <td style="border: solid black 1px;" rowspan="2">Para un mejor desarrollo de mis capacidades.</td>
+            <td style="border: solid black 1px;" rowspan="2">Como usuario quiero poder solucionar ejercicios o practicas integradas o de la comunidad para un mejor desarrollo de mis capacidades.</td>
             <td style="border: solid black 1px;">1</td>
             <td style="border: solid black 1px;">El usuario inicio el curso.</td>
             <td style="border: solid black 1px;">El usuario comenzó o termino el curso del cual quiere resolver los ejercicios propuestos.</td>
@@ -150,9 +134,7 @@ https://wireframe.cc/pro/pp/151d78c57362422
         </tr>
         <tr style="font-size: 14px; border: solid black 1px;">
             <td style="border: solid black 1px;" rowspan="2">8</td>
-            <td style="border: solid black 1px;" rowspan="2">Como usuario.</td>
-            <td style="border: solid black 1px;" rowspan="2">Quiero poder crear una clase.</td>
-            <td style="border: solid black 1px;" rowspan="2">Para que mis usuarios puedan ingresar a ella y controlar el proceso de los cursos de la clase.</td>
+            <td style="border: solid black 1px;" rowspan="2">Como usuario quiero poder crear una clase para que mis usuarios puedan ingresar a ella y controlar el proceso de los cursos de la clase.</td>
             <td style="border: solid black 1px;">1</td>
             <td style="border: solid black 1px;">El usuario tiene espacio para crear clases.</td>
             <td style="border: solid black 1px;">El usuario podrá crear la clase sin problemas.</td>
@@ -168,9 +150,7 @@ https://wireframe.cc/pro/pp/151d78c57362422
         </tr>
         <tr style="font-size: 14px; border: solid black 1px;">
             <td style="border: solid black 1px;">9</td>
-            <td style="border: solid black 1px;">Como usuario.</td>
-            <td style="border: solid black 1px;">Quiero poder compartir el Id de mi clase.</td>
-            <td style="border: solid black 1px;">Para que mis alumnos puedan entrar a ella.</td>
+            <td style="border: solid black 1px;">Como usuario quiero poder compartir el Id de mi clase Ppara que mis alumnos puedan entrar a ella.</td>
             <td style="border: solid black 1px;">1</td>
             <td style="border: solid black 1px;">Haber creado una clase.</td>
             <td style="border: solid black 1px;">El usuario quiere compartir el Id de una clase previamente creada.</td>
@@ -190,9 +170,7 @@ https://wireframe.cc/pro/pp/151d78c57362422
         </tr>
         <tr style="font-size: 14px; border: solid black 1px;">
             <td style="border: solid black 1px;" rowspan="4">11</td>
-            <td style="border: solid black 1px;" rowspan="4">Como usuario.</td>
-            <td style="border: solid black 1px;" rowspan="4">Quiero poder editar el contenido de un curso o clase</td>
-            <td style="border: solid black 1px;" rowspan="4">Para actualizar mi información en la página.</td>
+            <td style="border: solid black 1px;" rowspan="4">Como usuario quiero poder editar el contenido de un curso o clase para actualizar mi información en la página.</td>
             <td style="border: solid black 1px;">1</td>
             <td style="border: solid black 1px;">El usuario tiene espacio para crear clases.La clase o curso que se desea editar es pública y se quiere guardar en borrador.</td>
             <td style="border: solid black 1px;">El usuario quiere editar una clase o curso que ya ha creado anterior mente y es pública.</td>
@@ -222,9 +200,7 @@ https://wireframe.cc/pro/pp/151d78c57362422
         </tr>
         <tr style="font-size: 14px; border: solid black 1px;">
             <td style="border: solid black 1px;">12</td>
-            <td style="border: solid black 1px;">Como usuario.</td>
-            <td style="border: solid black 1px;">Quiero poder guardar el proceso de un curso iniciado.</td>
-            <td style="border: solid black 1px;">Para una mayor comodidad a la hora de aprender.</td>
+            <td style="border: solid black 1px;">Como usuario quiero poder guardar el proceso de un curso iniciado para una mayor comodidad a la hora de aprender.</td>
             <td style="border: solid black 1px;">1</td>
             <td style="border: solid black 1px;">Haber iniciado el curso.</td>
             <td style="border: solid black 1px;">Cuando el usuario este cansado como nosotros a las 11pm con hambre y sueño corrigiendo esta actividad y con un examen al día siguiente,otra actividad faltante de media técnica y más actividades pendientes y quiera guardar un curso iniciado.</td>
