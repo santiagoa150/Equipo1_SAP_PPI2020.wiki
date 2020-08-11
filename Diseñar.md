@@ -23,6 +23,16 @@
 </body>
 </html>
 
+## Cuadro de objetos OOUX
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+   <img  width="3000px" src="https://1.bp.blogspot.com/-LiUo1ovEcU0/XzLqGBgXxvI/AAAAAAAAO_M/DK65OyIm25g1xTuJ94qZn6o2WynzCZcOwCLcBGAsYHQ/d/OOUX.png">
+</body>
+</html>
+
 ## Mapa de Historia de Usuario.
 <html lang="en">
 <head>
