@@ -172,7 +172,7 @@
         </tr>
         <tr style="font-size: 14px; border: solid black 1px;">
             <td style="border: solid black 1px;">9</td>
-            <td style="border: solid black 1px;">Como usuario quiero poder compartir el Id de mi clase Ppara que mis alumnos puedan entrar a ella.</td>
+            <td style="border: solid black 1px;">Como usuario quiero poder compartir el Id de mi clasepara que mis alumnos puedan entrar a ella.</td>
             <td style="border: solid black 1px;">1</td>
             <td style="border: solid black 1px;">Haber creado una clase.</td>
             <td style="border: solid black 1px;">El usuario quiere compartir el Id de una clase previamente creada.</td>
