@@ -17,9 +17,9 @@
            <td style="border: solid black 1px;">Alta fidelidad</td>
        </tr>
        <tr>
-           <td style="border: solid black 1px;"><a style="text-decoration: none; color: black;" href="https://marvelapp.com/prototype/efjjdj0">Click para ver</a></td>
-           <td style="border: solid black 1px;"><a style="text-decoration: none; color: black;"href="https://wireframe.cc/pro/pp/151d78c57362422">Click para ver</a></td>
-           <td style="border: solid black 1px;"><a style="text-decoration: none; color: black;"href="https://marvelapp.com/prototype/5c67gc8">Click para ver</a></td>
+           <td style="border: solid black 1px;"><a style="text-decoration: none; color: black;" href="https://marvelapp.com/prototype/efjjdj0">Clic para ver</a></td>
+           <td style="border: solid black 1px;"><a style="text-decoration: none; color: black;"href="https://wireframe.cc/pro/pp/151d78c57362422">Clic para ver</a></td>
+           <td style="border: solid black 1px;"><a style="text-decoration: none; color: black;"href="https://marvelapp.com/prototype/5c67gc8">Clic para ver</a></td>
        </tr>
     </table>
 </body>
@@ -240,6 +240,10 @@
    <img  width="3000px" src="https://1.bp.blogspot.com/-Coe6r_R-06g/XzLkzjPUMRI/AAAAAAAAO-0/Ro9C5s4ycMkERqGGDasGlYXmyyPoqs-7ACLcBGAsYHQ/d/Diapositiva1.PNG">
 </body>
 </html>
+
+##### Clic para ver la imagen
+<a href="https://1.bp.blogspot.com/-Coe6r_R-06g/XzLkzjPUMRI/AAAAAAAAO-0/Ro9C5s4ycMkERqGGDasGlYXmyyPoqs-7ACLcBGAsYHQ/d/Diapositiva1.PNG">Clic</a>
+
 
 ## Cuadro de objetos OOUX
 <html lang="en">
