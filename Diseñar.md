@@ -230,6 +230,7 @@
     </table>
 </body>
 </html>
+
 ## Mapa de Historia de Usuario.
 <html lang="en">
 <head>
