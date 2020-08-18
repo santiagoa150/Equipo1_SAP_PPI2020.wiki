@@ -256,7 +256,41 @@
    <img  width="3000px" src="https://1.bp.blogspot.com/-LiUo1ovEcU0/XzLqGBgXxvI/AAAAAAAAO_M/DK65OyIm25g1xTuJ94qZn6o2WynzCZcOwCLcBGAsYHQ/d/OOUX.png">
 </body>
 </html>
+## Flujo de tareas.
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <p>Como un usuario nuevo en la aplicación quiero registrar mis datos personales para ser un usuario reconocido por el sistema.</p>
+    <img src="https://1.bp.blogspot.com/-x9aH6rgnb34/XzwlVkcTx8I/AAAAAAAAPEg/hSGoNEQn2GctRetctFxYF3WVcFXf1ooCwCLcBGAsYHQ/d/Diapositiva1.PNG">
+    <p>Como usuario quiero poder editar mi información personal para corregir datos mal ingresados.</p>
+    <img src="https://1.bp.blogspot.com/-mwvFTp-TGhs/XzwlWm38_0I/AAAAAAAAPEs/QiCNNT2DaJgM6aIeFNsjz_7xEt1gyuUjwCLcBGAsYHQ/d/Diapositiva2.PNG">
+    <p>Como usuario quiero poder ingresar a un curso sea incrustado o de la comunidad para reforzar mis conocimientos o aprender temas nuevos.</p>
+    <img src="https://1.bp.blogspot.com/-mwvFTp-TGhs/XzwlWm38_0I/AAAAAAAAPEs/QiCNNT2DaJgM6aIeFNsjz_7xEt1gyuUjwCLcBGAsYHQ/d/Diapositiva3.PNG">
+    <p>Como usuario quiero subir cursos propios de manera pública para que cualquier usuario de la aplicación pueda acceder a mi contenido.</p>
+    <img src="https://1.bp.blogspot.com/-mwvFTp-TGhs/XzwlWm38_0I/AAAAAAAAPEs/QiCNNT2DaJgM6aIeFNsjz_7xEt1gyuUjwCLcBGAsYHQ/d/Diapositiva4.PNG">
+    <p>Como usuario quiero guardar como borrador un curso en proceso para una mayor comodidad a la hora de crearlo.</p>
+    <img src="https://1.bp.blogspot.com/-mwvFTp-TGhs/XzwlWm38_0I/AAAAAAAAPEs/QiCNNT2DaJgM6aIeFNsjz_7xEt1gyuUjwCLcBGAsYHQ/d/Diapositiva5.PNG">
+    <p>Como usuario quiero calificar cursos de la comunidad para dar legitimidad al contenido o lo contrario.</p>
+    <img src="https://1.bp.blogspot.com/-mwvFTp-TGhs/XzwlWm38_0I/AAAAAAAAPEs/QiCNNT2DaJgM6aIeFNsjz_7xEt1gyuUjwCLcBGAsYHQ/d/Diapositiva6.PNG">
+    <p>Como usuario quiero poder solucionar ejercicios o practicas integradas o de la comunidad para un mejor desarrollo de mis capacidades.</p>
+    <img src="https://1.bp.blogspot.com/-mwvFTp-TGhs/XzwlWm38_0I/AAAAAAAAPEs/QiCNNT2DaJgM6aIeFNsjz_7xEt1gyuUjwCLcBGAsYHQ/d/Diapositiva7.PNG">
+    <p>Como usuario quiero poder crear una clase para que mis usuarios puedan ingresar a ella y controlar el proceso de los cursos de la clase.</p>
+    <img src="https://1.bp.blogspot.com/-mwvFTp-TGhs/XzwlWm38_0I/AAAAAAAAPEs/QiCNNT2DaJgM6aIeFNsjz_7xEt1gyuUjwCLcBGAsYHQ/d/Diapositiva8.PNG">
+    <p>Como usuario quiero poder eliminar cursos o clases previamente creados para eliminar mi contenido de la página.</p>
+    <img src="https://1.bp.blogspot.com/-mwvFTp-TGhs/XzwlWm38_0I/AAAAAAAAPEs/QiCNNT2DaJgM6aIeFNsjz_7xEt1gyuUjwCLcBGAsYHQ/d/Diapositiva9.PNG">
+    <p>Como usuario quiero poder editar el contenido de un curso o clase para actualizar mi información en la página.</p>
+    <img src="https://1.bp.blogspot.com/-mwvFTp-TGhs/XzwlWm38_0I/AAAAAAAAPEs/QiCNNT2DaJgM6aIeFNsjz_7xEt1gyuUjwCLcBGAsYHQ/d/Diapositiva10.PNG">
+    <p>Como usuario quiero poder guardar el proceso de un curso iniciado para una mayor comodidad a la hora de aprender.</p>
+    <img src="https://1.bp.blogspot.com/-mwvFTp-TGhs/XzwlWm38_0I/AAAAAAAAPEs/QiCNNT2DaJgM6aIeFNsjz_7xEt1gyuUjwCLcBGAsYHQ/d/Diapositiva11.PNG">
+</body>
+
+</html>
 ## Validación con 5 usuarios
 <!DOCTYPE html>
 <html lang="es">
