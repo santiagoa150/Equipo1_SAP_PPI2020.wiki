@@ -242,8 +242,20 @@
 </html>
 
 ### Clic para ver la imagen
-[Clic aquí para ver](https://1.bp.blogspot.com/-Coe6r_R-06g/XzLkzjPUMRI/AAAAAAAAO-0/Ro9C5s4ycMkERqGGDasGlYXmyyPoqs-7ACLcBGAsYHQ/d/Diapositiva1.PNG)
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <img src="https://1.bp.blogspot.com/-Coe6r_R-06g/XzLkzjPUMRI/AAAAAAAAO-0/Ro9C5s4ycMkERqGGDasGlYXmyyPoqs-7ACLcBGAsYHQ/d/Diapositiva1.PNG" alt="">
+</body>
+
+</html>
 
 ## Cuadro de objetos OOUX
 <html lang="en">
