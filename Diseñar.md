@@ -242,7 +242,7 @@
 </html>
 
 ##### Clic para ver la imagen
-<a href="https://1.bp.blogspot.com/-Coe6r_R-06g/XzLkzjPUMRI/AAAAAAAAO-0/Ro9C5s4ycMkERqGGDasGlYXmyyPoqs-7ACLcBGAsYHQ/d/Diapositiva1.PNG">Clic</a>
+[Clic aquí para ver](https://1.bp.blogspot.com/-Coe6r_R-06g/XzLkzjPUMRI/AAAAAAAAO-0/Ro9C5s4ycMkERqGGDasGlYXmyyPoqs-7ACLcBGAsYHQ/d/Diapositiva1.PNG)
 
 
 ## Cuadro de objetos OOUX
