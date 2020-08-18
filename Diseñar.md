@@ -368,7 +368,7 @@
             <td style="border: solid black 1px;">Recopilar la mayor candidad de información y si es fácil de usar.
             </td>
             <td style="border: solid black 1px;"><img style="width: 200px; height: 100px;"
-                    src="https://1.bp.blogspot.com/-051DIEajMXQ/XzMGGRDC_bI/AAAAAAAAO_8/2OuQl5tss8cNd01df68qDxhSi6VMYUMMQCLcBGAsYHQ/d/WhatsApp%2BImage%2B2020-08-11%2Bat%2B3.56.02%2BPM.jpeg">
+                    src="https://1.bp.blogspot.com/-tVn6SbY0phs/XzwXN7VBhWI/AAAAAAAAPEE/bFkAh59q3tshxz2H2nH4fwB5LYJgj-mCQCLcBGAsYHQ/d/Diapositiva1.PNG">
             </td>
         </tr>
     </table>
