@@ -6,3 +6,48 @@ https://learnwithus-a70yb1drk.vercel.app/
 ![](https://1.bp.blogspot.com/-G8PNMeEi7aM/X1Q5jzs5BFI/AAAAAAAAPQw/EObnlQla_CU0jyr6KEOxuh7NnnQBQ20gQCLcBGAsYHQ/s16000/Ppi%2BModelo%2BEntidad%2BRelaci%25C3%25B3n.png)
 
 # Servicios Backend a implementar
+
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plantilla</title>
+</head>
+<body>
+    <table>
+        <tr>
+            <td colspan="4">Nombre: Iniciar sesión</td>
+        </tr>
+        <tr>
+            <td colspan="4">Objetivo: Si el usuario está registrado, tiene la oportunidad de ingresar al sistema para acceder a todo el contenido de la plataforma.</td>
+        </tr>
+        <tr>
+            <td>Método</td>
+            <td>Url</td>
+            <td>Parámetros</td>
+            <td>Datos</td>
+        </tr>
+        <tr>
+            <td>GET</td>
+            <td>/:usuario</td>
+            <td>{
+                “UserName”: String
+                }
+                </td>
+            <td>{
+                “Nombre”: String,
+                “Apellido”: String,
+                “UserName”: "String,
+                “Correo”: String,
+                “Edad”: Int,
+                “FechaN”: Date,
+                “Sexo”: String,
+                “Contraseña”: String,
+                “Id”: Int,
+                “Image”: String
+               }
+               </td>
+        </tr>
+    </table>
+</body>
+</html>
