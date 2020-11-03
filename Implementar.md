@@ -34,18 +34,18 @@ https://learnwithus-a70yb1drk.vercel.app/
                 <p>“UserName”: String</p>
                 <p>}</p>
                 </td>
-            <td>{
-                “Nombre”: String,
-                “Apellido”: String,
-                “UserName”: "String,
-                “Correo”: String,
-                “Edad”: Int,
-                “FechaN”: Date,
-                “Sexo”: String,
-                “Contraseña”: String,
-                “Id”: Int,
-                “Image”: String
-               }
+            <td><p>{</p>
+                <p>“Nombre”: String,</p>
+                <p>“Apellido”: String,</p>
+                <p>“UserName”: "String,</p>
+                <p>“Correo”: String,</p>
+                <p>“Edad”: Int,</p>
+                <p>“FechaN”: Date,</p>
+                <p>“Sexo”: String,</p>
+                <p>“Contraseña”: String,</p>
+                <p>“Id”: Int,</p>
+                <p>“Image”: String</p>
+               <p>}</p>
                </td>
         </tr>
     </table>
