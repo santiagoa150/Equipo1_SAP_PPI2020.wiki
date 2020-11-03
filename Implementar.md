@@ -515,3 +515,284 @@ https://learnwithus-a70yb1drk.vercel.app/
     </table>
 </body>
 </html>
+<html lang="es">
+<body>
+    <table>
+        <tr>
+            <td colspan="4">Nombre: Agregar usuarios de una clase.</td>
+        </tr>
+        <tr>
+            <td colspan="4">Objetivo: Se usa para agregar usuarios a una clase, dependiendo de su Id.</td>
+        </tr>
+        <tr>
+            <td>Método</td>
+            <td>Url</td>
+            <td>Parámetros</td>
+            <td>Datos</td>
+        </tr>
+        <tr>
+            <td>POST</td>
+            <td>
+                <p>/Clases</p>
+            </td>
+            <td><p>{</p>
+                <p>“id_usuario”: Int,</p>
+                <p>“id_clase”: Int</p>
+                <p>}</p>
+                </td>
+            <td><p>{</p>
+                <p>“Status”: string,</p>
+               <p>}</p>
+               </td>
+        </tr>
+    </table>
+</body>
+</html>
+<html lang="es">
+<body>
+    <table>
+        <tr>
+            <td colspan="4">Nombre: Crear un curso.</td>
+        </tr>
+        <tr>
+            <td colspan="4">Objetivo: Se usa para crear un curso.</td>
+        </tr>
+        <tr>
+            <td>Método</td>
+            <td>Url</td>
+            <td>Parámetros</td>
+            <td>Datos</td>
+        </tr>
+        <tr>
+            <td>POST</td>
+            <td>
+                <p>/CrearCurso</p>
+            </td>
+            <td><p>{</p>
+                <p>“id_creador”: Int,</p>
+                <p>“id_clase”: Int</p>
+                <p>“título”: string</p>
+                <p>“tematica”: string</p>
+                <p>“materia”: string</p>
+                <p>“logo”: string</p>
+                <p>“contenido_t”: string</p>
+                <p>“contenido_d”: string</p>
+                <p>“contenido_e”: string</p>
+                <p>}</p>
+                </td>
+            <td><p>{</p>
+                <p>“Status”: string,</p>
+               <p>}</p>
+               </td>
+        </tr>
+    </table>
+</body>
+</html>
+<html lang="es">
+<body>
+    <table>
+        <tr>
+            <td colspan="4">Nombre: Actualizar información de un curso.</td>
+        </tr>
+        <tr>
+            <td colspan="4">Objetivo: Se usa para actualizar la información de un curso creado.</td>
+        </tr>
+        <tr>
+            <td>Método</td>
+            <td>Url</td>
+            <td>Parámetros</td>
+            <td>Datos</td>
+        </tr>
+        <tr>
+            <td>PUT</td>
+            <td>
+                <p>/CrearCurso</p>
+            </td>
+            <td><p>{</p>
+                <p>“id_clase”: Int</p>
+                <p>“título”: string</p>
+                <p>“tematica”: string</p>
+                <p>“materia”: string</p>
+                <p>“logo”: string</p>
+                <p>“contenido_t”: string</p>
+                <p>“contenido_d”: string</p>
+                <p>“contenido_e”: string</p>
+                <p>}</p>
+                </td>
+            <td><p>{</p>
+                <p>“Status”: string,</p>
+               <p>}</p>
+               </td>
+        </tr>
+    </table>
+</body>
+</html>
+<html lang="es">
+<body>
+    <table>
+        <tr>
+            <td colspan="4">Nombre: Borrar un curso.</td>
+        </tr>
+        <tr>
+            <td colspan="4">Objetivo: Se usa para borrar un curso creado.</td>
+        </tr>
+        <tr>
+            <td>Método</td>
+            <td>Url</td>
+            <td>Parámetros</td>
+            <td>Datos</td>
+        </tr>
+        <tr>
+            <td>DELETE</td>
+            <td>
+                <p>/misCursos</p>
+            </td>
+            <td><p>{</p>
+                <p>“id_curso”: Int</p>
+                <p>}</p>
+                </td>
+            <td><p>{</p>
+                <p>“Status”: string,</p>
+               <p>}</p>
+               </td>
+        </tr>
+    </table>
+</body>
+</html>
+<html lang="es">
+<body>
+    <table>
+        <tr>
+            <td colspan="4">Nombre: Borrar un clase.</td>
+        </tr>
+        <tr>
+            <td colspan="4">Objetivo: Se usa para borrar una clase creada.</td>
+        </tr>
+        <tr>
+            <td>Método</td>
+            <td>Url</td>
+            <td>Parámetros</td>
+            <td>Datos</td>
+        </tr>
+        <tr>
+            <td>DELETE</td>
+            <td>
+                <p>/Clase/:id</p>
+            </td>
+            <td><p>{</p>
+                <p>“id_curso”: Int</p>
+                <p>“id_creador”: Int</p>
+                <p>}</p>
+                </td>
+            <td><p>{</p>
+                <p>“Status”: string,</p>
+               <p>}</p>
+               </td>
+        </tr>
+    </table>
+</body>
+</html>
+<html lang="es">
+<body>
+    <table>
+        <tr>
+            <td colspan="4">Nombre: Información de una clase.</td>
+        </tr>
+        <tr>
+            <td colspan="4">Objetivo: Se usa para mostrar la información de una clase dentro de la clase.</td>
+        </tr>
+        <tr>
+            <td>Método</td>
+            <td>Url</td>
+            <td>Parámetros</td>
+            <td>Datos</td>
+        </tr>
+        <tr>
+            <td>GET</td>
+            <td>
+                <p>/Clase/:id</p>
+            </td>
+            <td><p>{</p>
+                <p>“id_clase”: Int</p>
+                <p>}</p>
+                </td>
+            <td><p>{</p>
+                <p>“id_clase”: Int</p>
+                <p>“titulo”: string</p>
+                <p>“cant_participantes”: Int</p>
+               <p>}</p>
+               </td>
+        </tr>
+    </table>
+</body>
+</html>
+<html lang="es">
+<body>
+    <table>
+        <tr>
+            <td colspan="4">Nombre: Mostrar participantes de una clase.</td>
+        </tr>
+        <tr>
+            <td colspan="4">Objetivo: Se usa para mostrar todos los participantes de una clase.</td>
+        </tr>
+        <tr>
+            <td>Método</td>
+            <td>Url</td>
+            <td>Parámetros</td>
+            <td>Datos</td>
+        </tr>
+        <tr>
+            <td>GET</td>
+            <td>
+                <p>/Clase/:id</p>
+            </td>
+            <td><p>{</p>
+                <p>“id_clase”: Int</p>
+                <p>}</p>
+                </td>
+            <td><p>{</p>
+                <p>“id_usuario”: Int</p>
+                <p>“nombre”: string</p>
+                <p>“apellido”: string</p>
+               <p>}</p>
+               </td>
+        </tr>
+    </table>
+</body>
+</html>
+<html lang="es">
+<body>
+    <table>
+        <tr>
+            <td colspan="4">Nombre: Mostrar cursos de una clase.</td>
+        </tr>
+        <tr>
+            <td colspan="4">Objetivo: Se usa para mostrar todos los cursos de una clase.</td>
+        </tr>
+        <tr>
+            <td>Método</td>
+            <td>Url</td>
+            <td>Parámetros</td>
+            <td>Datos</td>
+        </tr>
+        <tr>
+            <td>GET</td>
+            <td>
+                <p>/Clase/:id</p>
+            </td>
+            <td><p>{</p>
+                <p>“id_clase”: Int</p>
+                <p>}</p>
+                </td>
+            <td><p>{</p>
+                <p>“id_curso”: Int</p>
+                <p>“titulo”: string</p>
+                <p>“tematica”: string</p>
+                <p>“materia”: string</p>
+                <p>“logo”: string</p>
+               <p>}</p>
+               </td>
+        </tr>
+    </table>
+</body>
+</html>
