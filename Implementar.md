@@ -30,9 +30,9 @@ https://learnwithus-a70yb1drk.vercel.app/
         <tr>
             <td>GET</td>
             <td>/:usuario</td>
-            <td>{
-                “UserName”: String
-                }
+            <td><p>{</p>
+                <p>“UserName”: String</p>
+                <p>}</p>
                 </td>
             <td>{
                 “Nombre”: String,
