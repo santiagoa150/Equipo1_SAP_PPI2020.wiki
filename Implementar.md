@@ -46,3 +46,36 @@ https://learnwithus-a70yb1drk.vercel.app/
     </table>
 </body>
 </html>
+<html lang="es">
+<body>
+    <table>
+        <tr>
+            <td colspan="4">Nombre: Actualización de estado.</td>
+        </tr>
+        <tr>
+            <td colspan="4">Objetivo: Cuando el usuario inicia sesión o cierra sesión, se debe actualizar el estado para que así no pueda ingresar des otro dispositivo. </td>
+        </tr>
+        <tr>
+            <td>Método</td>
+            <td>Url</td>
+            <td>Parámetros</td>
+            <td>Datos</td>
+        </tr>
+        <tr>
+            <td>PUT</td>
+            <td>
+                <p>/</p>
+                <p>/Perfíl</p>
+            </td>
+            <td><p>{</p>
+                <p>“Estado”: String</p>
+                <p>}</p>
+                </td>
+            <td><p>{</p>
+                <p>“Status”: string</p>
+               <p>}</p>
+               </td>
+        </tr>
+    </table>
+</body>
+</html>
