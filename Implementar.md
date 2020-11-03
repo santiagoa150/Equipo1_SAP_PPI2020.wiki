@@ -79,3 +79,42 @@ https://learnwithus-a70yb1drk.vercel.app/
     </table>
 </body>
 </html>
+<html lang="es">
+<body>
+    <table>
+        <tr>
+            <td colspan="4">Nombre: Registro</td>
+        </tr>
+        <tr>
+            <td colspan="4">Objetivo: El usuario tiene la opción de Registrarse en la plataforma para hacer uso de los servicios del sistema.</td>
+        </tr>
+        <tr>
+            <td>Método</td>
+            <td>Url</td>
+            <td>Parámetros</td>
+            <td>Datos</td>
+        </tr>
+        <tr>
+            <td>POST</td>
+            <td>
+                <p>/</p>
+            </td>
+            <td><p>{</p>
+                <p>“Nombre": String</p>
+                <p>“Apellido": String</p>
+                <p>“UserName": String</p>
+                <p>“Correo": String</p>
+                <p>“Edad": Int</p>
+                <p>“FechaN": Date</p>
+                <p>“Sexo": String</p>
+                <p>“Contraseña": String</p>
+                <p>}</p>
+                </td>
+            <td><p>{</p>
+                <p>“Status”: string</p>
+               <p>}</p>
+               </td>
+        </tr>
+    </table>
+</body>
+</html>
